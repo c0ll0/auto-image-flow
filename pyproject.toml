@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["auto_image_flow"]
+
+[project]
+name = "auto-image-flow"
+version = "0.1.0"
+authors = [
+  { name="VEDIT", email="your.email@example.com" },
+]
+description = "Automated E-commerce Image Processing Pipeline"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "Pillow>=10.0.0",
+    "rembg>=2.0.50",
+    "watchdog>=3.0.0",
+    "rich>=13.0.0"
+]
+
+[project.scripts]
+auto-image-flow = "auto_image_flow.main:main"
